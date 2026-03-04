@@ -23,6 +23,7 @@
   -  [Aryaman Gupta](https://github.com/Gupta-Aryaman)
   -  [Aditya Bansal](https://github.com/AdityaBansal2310)
   -  [Ayush Kumar](https://github.com/AyushK-101)
+  -  [Alex Hopper](https://github.com/HopperAlex04)
 
 - ### **B**
 
